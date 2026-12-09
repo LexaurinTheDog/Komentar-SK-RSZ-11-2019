@@ -2,7 +2,7 @@
 
 Odborný komentár k zákonu č. 11/2019 Z. z. o pravidlách riešenia sporov týkajúcich sa zdanenia, ktorý upravuje procesné pravidlá riešenia sporov medzi Slovenskou republikou a inými štátmi o výklade a uplatňovaní zmlúv o zamedzení dvojitého zdanenia. Zákon rozlišuje tri konania: konanie o zamedzení dvojitého zdanenia s iným členským štátom Európskej únie s poradnou komisiou alebo komisiou pre alternatívne riešenie sporov a záväzným výsledkom (preberá smernicu Rady (EÚ) 2017/1852), konanie na základe bilaterálnej zmluvy o zamedzení dvojitého zdanenia a konanie na základe dohovoru o zamedzení dvojitého zdanenia v súvislosti s úpravou zisku združených podnikov. Príslušným orgánom Slovenskej republiky je Ministerstvo financií Slovenskej republiky.
 
-Komentár obsahuje **38 jednotiek** (§ 1 – § 37 a prílohu) rozdelených do **2 kapitol**. Pri každej jednotke je uvedené doslovné znenie, poznámky pod čiarou zo zdroja a vecný výklad.
+Komentár obsahuje **38 jednotiek** (§ 1 – § 37 a príloha) rozdelených do **2 kapitol**. Pri každej jednotke je uvedené doslovné znenie, poznámky pod čiarou zo zdroja a vecný výklad.
 
 - **Konsolidované znenie účinné od:** 1. 6. 2023 (verzia `20230601`; aktuálne znenie ku dňu spracovania 9. 12. 2026)
 - **Zdroj (verzia):** [static.slov-lex.sk/static/SK/ZZ/2019/11/20230601.html](https://static.slov-lex.sk/static/SK/ZZ/2019/11/20230601.html)
